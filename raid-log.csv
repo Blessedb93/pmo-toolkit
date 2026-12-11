@@ -1,0 +1,6 @@
+ID,Type,Title,Description,Impact (H/M/L),Likelihood (H/M/L),Owner,Date Raised,Due Date,Status,Mitigation or Next Step
+R-01,Risk,Vendor resource turnover,Integration vendor may rotate key developers before UAT,H,M,Vendor Manager,2026-10-02,2026-12-15,Open,Named-resource clause confirmed; knowledge transfer sessions scheduled
+R-02,Risk,Data conversion quality,Legacy vendor master data contains duplicates,M,H,Data Lead,2026-10-10,2026-11-30,Mitigating,Deduplication rules agreed; two mock conversions planned
+A-01,Assumption,Banking test environment available,Bank sandbox available for integration testing from 11/01,M,L,Integration Lead,2026-09-20,2026-11-01,Validated,Confirmed with bank on 10/28
+I-01,Issue,Interface defect,Payment file rejected due to format mismatch,H,H,Integration Lead,2026-11-18,2026-12-11,In progress,Vendor fix in testing; daily triage
+D-01,Dependency,Security role design,Role design must be approved before UAT user setup,H,M,Security Architect,2026-10-15,2026-12-01,Closed,Approved at architecture review 11/24
